@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell.exe -Command \"Get-Content -Path 'D:\\\\111\\\\vue_wuye\\\\youhua.md' -Encoding UTF8 -Raw\")",
+      "Bash(for f:*)",
+      "Bash(do sed:*)",
+      "Bash(done)",
+      "Bash(grep -l \"@CrossOrigin\" D:/111/vue_wuye/src/main/java/com/boot/controller/*.java)",
+      "Bash(do)",
+      "Bash(sed -i '/import org.springframework.web.bind.annotation.CrossOrigin;/d' \"$f\")",
+      "Bash(grep -l \"@CrossOrigin\\\\|CrossOrigin\" D:/111/vue_wuye/src/main/java/com/boot/controller/*.java)",
+      "Bash(ls \"D:/111/vue_wuye/src/main/java/com/boot/util/\"*.java)",
+      "Bash(ls \"D:/111/vue_wuye/src/main/java/com/boot/config/\"*.java)",
+      "Bash(ls \"D:/111/vue_wuye/src/main/java/com/boot/interceptor/\"*.java)",
+      "Bash(grep -rL admin-auth.js D:/111/vue_wuye/src/main/resources/static/admin/*.html)",
+      "Bash(xargs -I{} basename {})"
+    ]
+  }
+}
